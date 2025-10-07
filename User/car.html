@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoStyle - Premium Car Clothing & Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: white;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="hero-gradient text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold">
+                    🏎️ AutoStyle
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link hover:text-gray-200">Home</a>
+                    <a href="#products" class="nav-link hover:text-gray-200">Products</a>
+                    <a href="#about" class="nav-link hover:text-gray-200">About</a>
+                    <a href="#contact" class="nav-link hover:text-gray-200">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="hover:text-gray-200">🔍</button>
+                    <button class="hover:text-gray-200">🛒</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 animate-pulse">Premium Car Clothing</h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-100">Protect Your Vehicle with Style</p>
+            <button class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition shadow-lg hover:shadow-xl transform hover:scale-105">
+                Shop Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="text-5xl mb-4">🛡️</div>
+                    <h3 class="text-xl font-semibold mb-2">Premium Protection</h3>
+                    <p class="text-gray-600">High-quality materials that protect your car from all elements</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="text-5xl mb-4">✨</div>
+                    <h3 class="text-xl font-semibold mb-2">Custom Fit</h3>
+                    <p class="text-gray-600">Tailored covers for every car make and model</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="text-5xl mb-4">🚚</div>
+                    <h3 class="text-xl font-semibold mb-2">Free Shipping</h3>
+                    <p class="text-gray-600">Fast and free delivery on all orders</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Our Products</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="h-64 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <span class="text-8xl">🚗</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Full Car Cover</h3>
+                        <p class="text-gray-600 mb-4">Waterproof and UV-resistant protection for your entire vehicle</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-purple-600">$89.99</span>
+                            <button class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="h-64 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <span class="text-8xl">🪟</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Windshield Cover</h3>
+                        <p class="text-gray-600 mb-4">Protect against sun, ice, and snow with magnetic attachment</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-purple-600">$34.99</span>
+                            <button class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover">
+                    <div class="h-64 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <span class="text-8xl">💺</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Seat Covers Set</h3>
+                        <p class="text-gray-600 mb-4">Premium leather-like material, easy installation</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-purple-600">$129.99</span>
+                            <button class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">About AutoStyle</h2>
+                <p class="text-lg text-gray-600 mb-6">
+                    We specialize in premium car clothing and accessories designed to protect and enhance your vehicle. With over 10 years of experience, we provide high-quality products that combine functionality with style.
+                </p>
+                <p class="text-lg text-gray-600">
+                    Our mission is to offer car owners the best protection solutions while maintaining affordability and excellent customer service.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Get In Touch</h2>
+            <div class="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-8">
+                <form>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="Your name">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="your@email.com">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="hero-gradient text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-lg mb-4">🏎️ AutoStyle - Premium Car Clothing</p>
+            <p class="text-gray-200">© 2025 AutoStyle. All rights reserved.</p>
+            <div class="mt-4 flex justify-center space-x-6">
+                <a href="#" class="hover:text-gray-200">Facebook</a>
+                <a href="#" class="hover:text-gray-200">Instagram</a>
+                <a href="#" class="hover:text-gray-200">Twitter</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
